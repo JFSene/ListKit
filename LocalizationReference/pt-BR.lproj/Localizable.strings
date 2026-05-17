@@ -1,0 +1,11 @@
+/* Reference copy — source of truth is ListKit/Resources/Localizable.xcstrings */
+
+"app.name" = "ListKit";
+"common.cancel" = "Cancelar";
+"common.create" = "Criar";
+"common.delete" = "Excluir";
+"common.error" = "Erro";
+"common.ok" = "OK";
+"list_type.shopping" = "Lista de Compras";
+"list_type.task" = "Tarefas";
+"list_type.goal" = "Metas";
